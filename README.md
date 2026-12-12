@@ -56,15 +56,15 @@ I'm currently studying CS in NUST MISIS university.
 <!--START_SECTION:waka-->
 
 ```python
-From: 04 December 2026 - To: 11 December 2026
+From: 05 December 2026 - To: 11 December 2026
 
-Total Time: 9 hrs 9 mins
+Total Time: 7 hrs 38 mins
 
-Python       2 hrs 47 mins         ■■■■■■■■□□□□□□□□□□□□□□□□□   30.41 %
-Go           2 hrs 21 mins         ■■■■■■□□□□□□□□□□□□□□□□□□□   25.75 %
-Markdown     2 hrs 13 mins         ■■■■■■□□□□□□□□□□□□□□□□□□□   24.14 %
-C            1 hrs 13 mins         ■■■□□□□□□□□□□□□□□□□□□□□□□   13.27 %
-Javascript   0 hrs 26 mins         ■□□□□□□□□□□□□□□□□□□□□□□□□   04.75 %
+Python       2 hrs 49 mins         ■■■■■■■■■□□□□□□□□□□□□□□□□   36.85 %
+Markdown     2 hrs 8 mins          ■■■■■■■□□□□□□□□□□□□□□□□□□   27.89 %
+Go           1 hrs 15 mins         ■■■■□□□□□□□□□□□□□□□□□□□□□   16.34 %
+C            0 hrs 46 mins         ■■■□□□□□□□□□□□□□□□□□□□□□□   10.07 %
+Javascript   0 hrs 31 mins         ■■□□□□□□□□□□□□□□□□□□□□□□□   06.76 %
 ```
 
 <!--END_SECTION:waka-->
